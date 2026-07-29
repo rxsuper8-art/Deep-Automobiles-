@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Automobiles | Hero MotoCorp Showroom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1920x1080/1a1a1a/e63946?text=Hero+MotoCorp+Showroom');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        heroRed: '#E31837', // Hero MotoCorp brand red
+                        heroDark: '#1A1A1A',
+                        heroLight: '#F3F4F6'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="#" class="flex-shrink-0 flex items-center gap-3">
+                        <i class="fa-solid fa-motorcycle text-heroRed text-3xl"></i>
+                        <div>
+                            <span class="font-bold text-2xl tracking-tight text-heroDark">DEEP</span>
+                            <span class="font-semibold text-xl tracking-tight text-heroRed">AUTOMOBILES</span>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest font-semibold mt-0.5">Authorized Hero Dealer</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-heroRed px-3 py-2 rounded-md text-sm font-semibold transition-colors">Home</a>
+                    <a href="#bikes" class="text-gray-700 hover:text-heroRed px-3 py-2 rounded-md text-sm font-semibold transition-colors">Our Bikes</a>
+                    <a href="#services" class="text-gray-700 hover:text-heroRed px-3 py-2 rounded-md text-sm font-semibold transition-colors">Repair & Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-heroRed px-3 py-2 rounded-md text-sm font-semibold transition-colors">About Us</a>
+                    <a href="#contact" class="bg-heroRed text-white hover:bg-red-700 px-5 py-2.5 rounded-full text-sm font-bold transition-colors shadow-sm">Contact Us</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-heroRed focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 shadow-lg">
+                <a href="#home" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-heroRed hover:bg-gray-50">Home</a>
+                <a href="#bikes" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-heroRed hover:bg-gray-50">Our Bikes</a>
+                <a href="#services" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-heroRed hover:bg-gray-50">Repair & Services</a>
+                <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-heroRed hover:bg-gray-50">About Us</a>
+                <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-heroRed font-bold hover:bg-gray-50">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center pt-20">
+        <div class="text-center px-4 max-w-4xl mx-auto">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 drop-shadow-lg leading-tight">
+                Ride Your Story With <span class="text-heroRed">Hero</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light drop-shadow-md">
+                Welcome to Deep Automobiles, your trusted destination for the latest Hero motorcycles, scooters, and expert repair services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#bikes" class="bg-heroRed hover:bg-red-700 text-white font-bold py-3.5 px-8 rounded-full shadow-lg transition-transform transform hover:-translate-y-1">
+                    Explore Bikes
+                </a>
+                <a href="#services" class="bg-white hover:bg-gray-100 text-heroDark font-bold py-3.5 px-8 rounded-full shadow-lg transition-transform transform hover:-translate-y-1 border border-gray-200">
+                    Book a Service
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Bikes Section -->
+    <section id="bikes" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-heroDark mb-4">Our Top Selling Models</h2>
+                <div class="w-24 h-1 bg-heroRed mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Discover the perfect Hero motorcycle that matches your journey – built for power, performance, and pride.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Bike Card 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 service-card">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="https://placehold.co/600x400/f3f4f6/1a1a1a?text=Splendor+Plus" alt="Hero Splendor Plus" class="w-full h-full object-cover object-center">
+                        <div class="absolute top-4 right-4 bg-heroRed text-white text-xs font-bold px-2 py-1 rounded">Best Seller</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-heroDark mb-2">Hero Splendor Plus</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">The bond of reliability, reimagined for a new generation. Delivers 70 kmpl with E20 fuel.</p>
+                        <div class="flex justify-between items-center mb-4 text-sm font-medium text-gray-700">
+                            <span><i class="fa-solid fa-gauge-high text-heroRed mr-1"></i> 97.2 cc</span>
+                            <span><i class="fa-solid fa-gas-pump text-heroRed mr-1"></i> 70 kmpl</span>
+                        </div>
+                        <p class="text-lg font-bold text-heroDark mb-4">Starts at ₹ 74,152*</p>
+                        <button class="w-full bg-heroDark hover:bg-black text-white font-semibold py-2 rounded-lg transition-colors" onclick="openEnquiryModal('Hero Splendor Plus')">Enquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Bike Card 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 service-card">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="https://placehold.co/600x400/f3f4f6/1a1a1a?text=Xtreme+125R" alt="Hero Xtreme 125R" class="w-full h-full object-cover object-center">
+                        <div class="absolute top-4 right-4 bg-black text-white text-xs font-bold px-2 py-1 rounded">Sporty</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-heroDark mb-2">Hero Xtreme 125R</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Sporty 125cc bike with 3 ride modes, wide rear tyre, and monoshock suspension.</p>
+                        <div class="flex justify-between items-center mb-4 text-sm font-medium text-gray-700">
+                            <span><i class="fa-solid fa-gauge-high text-heroRed mr-1"></i> 125 cc</span>
+                            <span><i class="fa-solid fa-bolt text-heroRed mr-1"></i> 11.4 BHP</span>
+                        </div>
+                        <p class="text-lg font-bold text-heroDark mb-4">Starts at ₹ 89,000*</p>
+                        <button class="w-full bg-heroDark hover:bg-black text-white font-semibold py-2 rounded-lg transition-colors" onclick="openEnquiryModal('Hero Xtreme 125R')">Enquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Bike Card 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 service-card">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="https://placehold.co/600x400/f3f4f6/1a1a1a?text=Destini+125" alt="Hero Destini 125" class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-heroDark mb-2">New Destini 125</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Stylish & comfortable family scooter with retro chrome styling and long seat.</p>
+                        <div class="flex justify-between items-center mb-4 text-sm font-medium text-gray-700">
+                            <span><i class="fa-solid fa-gauge-high text-heroRed mr-1"></i> 124.6 cc</span>
+                            <span><i class="fa-solid fa-gas-pump text-heroRed mr-1"></i> 60 kmpl*</span>
+                        </div>
+                        <p class="text-lg font-bold text-heroDark mb-4">Starts at ₹ 78,699*</p>
+                        <button class="w-full bg-heroDark hover:bg-black text-white font-semibold py-2 rounded-lg transition-colors" onclick="openEnquiryModal('New Destini 125')">Enquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Bike Card 4 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 service-card">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="https://placehold.co/600x400/f3f4f6/1a1a1a?text=Xoom+110" alt="Hero Xoom 110" class="w-full h-full object-cover object-center">
+                        <div class="absolute top-4 right-4 bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded">Smart</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-heroDark mb-2">Hero Xoom 110</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Fastest acceleration in segment, sporty design, and corner bending lights.</p>
+                        <div class="flex justify-between items-center mb-4 text-sm font-medium text-gray-700">
+                            <span><i class="fa-solid fa-gauge-high text-heroRed mr-1"></i> 110.9 cc</span>
+                            <span><i class="fa-solid fa-rocket text-heroRed mr-1"></i> Agile</span>
+                        </div>
+                        <p class="text-lg font-bold text-heroDark mb-4">Starts at ₹ 72,351*</p>
+                        <button class="w-full bg-heroDark hover:bg-black text-white font-semibold py-2 rounded-lg transition-colors" onclick="openEnquiryModal('Hero Xoom 110')">Enquire Now</button>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-xs text-gray-500 mb-6">*Ex-showroom prices. Subject to change.</p>
+                <button class="bg-transparent border-2 border-heroRed text-heroRed hover:bg-heroRed hover:text-white font-bold py-3 px-8 rounded-full transition-colors" onclick="showMessage('Full catalog is currently being updated. Please visit the showroom for all models.')">
+                    View All Models
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-heroDark mb-4">Expert Repair & Maintenance</h2>
+                <div class="w-24 h-1 bg-heroRed mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Keep your Hero performing at its best with our certified mechanics and genuine parts.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center service-card">
+                    <div class="w-16 h-16 bg-red-50 text-heroRed rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-wrench text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-heroDark">General Servicing</h3>
+                    <p class="text-gray-600 mb-6 text-sm">Comprehensive check-up, oil change, filter replacement, and tuning for optimal mileage and performance.</p>
+                    <button class="text-heroRed font-semibold hover:text-red-700" onclick="openServiceModal('General Servicing')">Book Slot <i class="fa-solid fa-arrow-right ml-1 text-sm"></i></button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center service-card">
+                    <div class="w-16 h-16 bg-red-50 text-heroRed rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-cogs text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-heroDark">Major Repairs</h3>
+                    <p class="text-gray-600 mb-6 text-sm">Engine overhauls, clutch plate replacements, suspension work, and electrical troubleshooting by experts.</p>
+                    <button class="text-heroRed font-semibold hover:text-red-700" onclick="openServiceModal('Major Repairs')">Get Estimate <i class="fa-solid fa-arrow-right ml-1 text-sm"></i></button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center service-card">
+                    <div class="w-16 h-16 bg-red-50 text-heroRed rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-shield-halved text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-heroDark">Genuine Spare Parts</h3>
+                    <p class="text-gray-600 mb-6 text-sm">We use only 100% genuine Hero MotoCorp spare parts and recommended lubricants to ensure longevity.</p>
+                    <button class="text-heroRed font-semibold hover:text-red-700" onclick="openServiceModal('Spare Parts Inquiry')">Inquire Parts <i class="fa-solid fa-arrow-right ml-1 text-sm"></i></button>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-heroDark rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
+                <!-- Background pattern -->
+                <div class="absolute inset-0 opacity-10">
+                    <i class="fa-solid fa-motorcycle absolute -bottom-10 -right-10 text-9xl"></i>
+                </div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4">Need Urgent Assistance?</h3>
+                    <p class="text-gray-300 mb-8 max-w-2xl mx-auto">We offer express service slots for quick fixes and breakdown assistance within city limits.</p>
+                    <a href="tel:+919876543210" class="inline-flex items-center justify-center bg-heroRed hover:bg-red-700 text-white font-bold py-4 px-8 rounded-full shadow-lg transition-colors text-lg">
+                        <i class="fa-solid fa-phone mr-3"></i> Call Service Center: +91 98765 43210
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <div class="relative rounded-2xl overflow-hidden shadow-xl">
+                        <img src="https://placehold.co/800x600/1a1a1a/e63946?text=Showroom+Interior" alt="Deep Automobiles Showroom" class="w-full h-auto object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end">
+                            <div class="p-6 text-white">
+                                <p class="font-bold text-xl">Serving since 2010</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-heroDark mb-4">About Deep Automobiles</h2>
+                    <div class="w-16 h-1 bg-heroRed rounded-full mb-6"></div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Deep Automobiles is a premier authorized dealer for Hero MotoCorp, dedicated to providing an exceptional two-wheeler buying and ownership experience. Our state-of-the-art showroom displays the complete range of Hero motorcycles and scooters.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        We don't just sell bikes; we build relationships. Our fully equipped, modern workshop is staffed by factory-trained technicians who treat every vehicle with the utmost care, ensuring your ride is always smooth and safe.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg text-heroRed">
+                                <i class="fa-solid fa-users text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">5000+</h4>
+                                <p class="text-sm text-gray-500">Happy Customers</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg text-heroRed">
+                                <i class="fa-solid fa-award text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Certified</h4>
+                                <p class="text-sm text-gray-500">Hero Technicians</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg text-heroRed">
+                                <i class="fa-solid fa-star text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">4.8/5</h4>
+                                <p class="text-sm text-gray-500">Customer Rating</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg text-heroRed">
+                                <i class="fa-solid fa-check-circle text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">100%</h4>
+                                <p class="text-sm text-gray-500">Genuine Parts</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-heroDark mb-4">Visit Our Showroom</h2>
+                <div class="w-24 h-1 bg-heroRed mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">We are ready to assist you with sales, service, or spare parts inquiries.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Contact Info -->
+                <div class="lg:col-span-1 space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                        <div class="bg-red-50 p-3 rounded-full text-heroRed shrink-0">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Location</h4>
+                            <p class="text-sm text-gray-600">123 Main Auto Hub Road,<br>City Center Area, State 123456</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                        <div class="bg-red-50 p-3 rounded-full text-heroRed shrink-0">
+                            <i class="fa-solid fa-phone text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Phone</h4>
+                            <p class="text-sm text-gray-600">Sales: +91 98765 43210<br>Service: +91 98765 43211</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                        <div class="bg-red-50 p-3 rounded-full text-heroRed shrink-0">
+                            <i class="fa-solid fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Business Hours</h4>
+                            <p class="text-sm text-gray-600">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:col-span-2 bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <h3 class="text-2xl font-bold text-heroDark mb-6">Send us a Message</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label for="interest" class="block text-sm font-medium text-gray-700 mb-2">I'm interested in</label>
+                            <select id="interest" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all bg-white">
+                                <option value="buy">Buying a New Bike</option>
+                                <option value="service">Booking a Service</option>
+                                <option value="parts">Spare Parts</option>
+                                <option value="other">Other Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-heroRed hover:bg-red-700 text-white font-bold py-3.5 px-8 rounded-lg shadow-md transition-colors">
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-heroDark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-motorcycle text-heroRed text-2xl"></i>
+                        <div>
+                            <span class="font-bold text-xl tracking-tight">DEEP</span>
+                            <span class="font-semibold text-lg tracking-tight text-heroRed">AUTO</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">
+                        Your trusted partner for Hero two-wheelers. Committed to excellence in sales and service.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-facebook text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Home</a></li>
+                        <li><a href="#bikes" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Our Bikes</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Services</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-heroRed transition-colors text-sm">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Models</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Splendor Plus</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Xtreme 125R</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Destini 125</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-heroRed transition-colors text-sm">Xoom 110</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Deep Automobiles. All rights reserved.</p>
+                <p class="mt-2 md:mt-0">Not an official Hero MotoCorp website. Created for demonstration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals & Messages Overlay Container -->
+    <div id="messageOverlay" class="fixed inset-0 bg-black/60 z-[100] hidden flex items-center justify-center p-4">
+        <!-- Generic Message Box -->
+        <div id="messageBox" class="bg-white rounded-xl shadow-2xl max-w-sm w-full p-6 transform scale-95 opacity-0 transition-all duration-300 hidden">
+            <div class="text-center">
+                <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100 mb-4">
+                    <i class="fa-solid fa-check text-green-600 text-xl"></i>
+                </div>
+                <h3 class="text-lg leading-6 font-medium text-gray-900" id="messageTitle">Success</h3>
+                <div class="mt-2">
+                    <p class="text-sm text-gray-500" id="messageText">Action completed successfully.</p>
+                </div>
+                <div class="mt-6">
+                    <button type="button" onclick="closeOverlay()" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-heroRed text-base font-medium text-white hover:bg-red-700 focus:outline-none sm:text-sm">
+                        OK
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enquiry/Booking Modal -->
+        <div id="enquiryModal" class="bg-white rounded-xl shadow-2xl max-w-md w-full p-6 transform scale-95 opacity-0 transition-all duration-300 hidden relative">
+            <button onclick="closeOverlay()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <h3 class="text-2xl font-bold text-heroDark mb-2" id="modalTitle">Enquiry</h3>
+            <p class="text-sm text-gray-500 mb-6" id="modalSubtitle">Please provide your details, and our team will get back to you shortly.</p>
+            
+            <form onsubmit="handleModalSubmit(event)">
+                <input type="hidden" id="modalSubject" value="">
+                <div class="space-y-4">
+                    <div>
+                        <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all text-sm" placeholder="Your Name">
+                    </div>
+                    <div>
+                        <input type="tel" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all text-sm" placeholder="Phone Number">
+                    </div>
+                    <div>
+                        <textarea rows="3" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-heroRed focus:border-transparent outline-none transition-all text-sm" placeholder="Any specific requirements?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-heroDark hover:bg-black text-white font-bold py-3 rounded-lg transition-colors mt-2">
+                        Submit Request
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Add shadow to nav on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // --- Custom Alert/Modal Logic ---
+        const overlay = document.getElementById('messageOverlay');
+        const messageBox = document.getElementById('messageBox');
+        const enquiryModal = document.getElementById('enquiryModal');
+
+        function openOverlay(elementToShow) {
+            overlay.classList.remove('hidden');
+            // Small delay to allow display:block to apply before animating opacity
+            setTimeout(() => {
+                elementToShow.classList.remove('hidden');
+                elementToShow.classList.remove('scale-95', 'opacity-0');
+                elementToShow.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeOverlay() {
+            // Animate out all possible modals
+            const modals = [messageBox, enquiryModal];
+            modals.forEach(modal => {
+                if (!modal.classList.contains('hidden')) {
+                    modal.classList.remove('scale-100', 'opacity-100');
+                    modal.classList.add('scale-95', 'opacity-0');
+                }
+            });
+
+            // Hide overlay after animation completes
+            setTimeout(() => {
+                overlay.classList.add('hidden');
+                modals.forEach(modal => modal.classList.add('hidden'));
+            }, 300);
+        }
+
+        // Close on clicking outside modal
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) {
+                closeOverlay();
+            }
+        });
+
+        // Basic Message Box
+        function showMessage(text, title = 'Information') {
+            document.getElementById('messageTitle').innerText = title;
+            document.getElementById('messageText').innerText = text;
+            
+            // Set icon based on title
+            const iconContainer = messageBox.querySelector('div.mx-auto');
+            if(title === 'Success') {
+                iconContainer.className = 'mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100 mb-4';
+                iconContainer.innerHTML = '<i class="fa-solid fa-check text-green-600 text-xl"></i>';
+            } else {
+                iconContainer.className = 'mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 mb-4';
+                iconContainer.innerHTML = '<i class="fa-solid fa-info text-blue-600 text-xl"></i>';
+            }
+
+            enquiryModal.classList.add('hidden');
+            openOverlay(messageBox);
+        }
+
+        // Enquiry/Booking Modal Openers
+        window.openEnquiryModal = function(bikeName) {
+            document.getElementById('modalTitle').innerText = 'Enquire: ' + bikeName;
+            document.getElementById('modalSubtitle').innerText = 'Get the best quote and offers for ' + bikeName + '.';
+            document.getElementById('modalSubject').value = 'Bike Enquiry: ' + bikeName;
+            
+            messageBox.classList.add('hidden');
+            openOverlay(enquiryModal);
+        }
+
+        window.openServiceModal = function(serviceName) {
+            document.getElementById('modalTitle').innerText = 'Book: ' + serviceName;
+            document.getElementById('modalSubtitle').innerText = 'Schedule your ' + serviceName.toLowerCase() + ' with our expert technicians.';
+            document.getElementById('modalSubject').value = 'Service Booking: ' + serviceName;
+            
+            messageBox.classList.add('hidden');
+            openOverlay(enquiryModal);
+        }
+
+        // Form Handlers
+        window.handleFormSubmit = function(e) {
+            e.preventDefault();
+            // In a real app, you would send this data to a server
+            e.target.reset();
+            showMessage('Thank you for contacting Deep Automobiles. Our team will reach out to you shortly.', 'Success');
+        }
+
+        window.handleModalSubmit = function(e) {
+            e.preventDefault();
+            const subject = document.getElementById('modalSubject').value;
+            // In a real app, send data to server
+            e.target.reset();
+            closeOverlay();
+            
+            // Show success message after a tiny delay
+            setTimeout(() => {
+                showMessage(`Request received for ${subject}. We will contact you soon!`, 'Success');
+            }, 350);
+        }
+    </script>
+</body>
+</html>
